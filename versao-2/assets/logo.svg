@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Master Limp">
+  <defs>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8be6"/><stop offset="1" stop-color="#0e3d75"/></linearGradient>
+  </defs>
+  <path d="M7 44c9 13 36 17 50-6" fill="none" stroke="#3fa535" stroke-width="5" stroke-linecap="round"/>
+  <path d="M30 5S14 24 14 36a16 16 0 0 0 32 0C46 24 30 5 30 5Z" fill="url(#d)"/>
+  <path d="M23 32a8 8 0 0 0 4 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  <path d="M50 6l1.8 4.6L56 12l-4.2 1.4L50 18l-1.8-4.6L44 12l4.2-1.4Z" fill="#8cc63f"/>
+</svg>
