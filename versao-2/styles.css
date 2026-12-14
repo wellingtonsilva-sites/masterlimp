@@ -343,3 +343,7 @@ h2 { color: var(--ink); font-size: clamp(2rem, 3.8vw, 3rem); font-weight: 600; l
 @media print {
   .site-header, .mobile-cta { display: none; }
 }
+
+/* Número do WhatsApp clicável no meio do texto */
+.wa-num { font-weight: 700; white-space: nowrap; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; transition: opacity .2s ease; }
+.wa-num:hover { opacity: .75; }
